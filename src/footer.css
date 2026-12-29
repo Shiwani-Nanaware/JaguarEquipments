@@ -1,0 +1,448 @@
+/* Location and contact actions */
+.office {
+  background: #fbf8f1;
+  border-top: 1px solid var(--line);
+}
+.office-layout {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 35% minmax(0, 1fr);
+  gap: 7%;
+  padding-block: clamp(48px, 5.25vw, 86px);
+}
+.office-copy h2,
+.updates h2 {
+  font-weight: 590;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+.office-copy h2 {
+  font-size: clamp(2.1rem, 3.45vw, 3.35rem);
+}
+.office address {
+  display: grid;
+  gap: 16px;
+  margin: 26px 0 30px;
+  font-size: 1rem;
+  line-height: 1.65;
+  font-style: normal;
+  max-width: 400px;
+}
+.office address > * {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  overflow-wrap: anywhere;
+}
+.office address div {
+  color: var(--sub);
+}
+.office address a {
+  width: fit-content;
+  font-weight: 560;
+}
+.office address svg {
+  margin-top: 3px;
+  stroke-width: 1.75;
+  width: 20px;
+  height: 20px;
+  color: var(--orange);
+}
+.office-map {
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 24px;
+  background: #eeeadf;
+  border: 1px solid #d8d4ca;
+  height: clamp(340px, 28vw, 435px);
+}
+.office-map iframe {
+  border: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.office .btn {
+  padding-inline: 26px;
+}
+
+/* The form owns its full column. Only the email field can shrink. */
+.site-end {
+  background: #20221e;
+  color: #e6e5de;
+  --rule: 1px solid #ffffff29;
+}
+.updates {
+  padding-block: clamp(36px, 4.2vw, 68px);
+  display: grid;
+  grid-template-columns: 1fr minmax(400px, 46%);
+  align-items: center;
+  gap: 5%;
+  border-bottom: var(--rule);
+}
+.updates h2 {
+  font-size: clamp(2rem, 2.85vw, 2.9rem);
+  color: #fffdf7;
+}
+.updates p {
+  margin-top: 10px;
+  color: #d1d1c9;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.signup-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  padding: 5px;
+  border: 1px solid #ffffff4a;
+  background: #ffffff0c;
+  border-radius: 60px;
+  gap: 6px;
+}
+.signup-row label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: #d2d1c8;
+  padding-left: 16px;
+  min-width: 0;
+}
+.signup-row input {
+  flex: 1 1 0%;
+  min-width: 0;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  color: white;
+  padding-block: 12px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.signup-row input::placeholder {
+  color: #c1c1b9;
+  opacity: 1;
+}
+.signup-row input:focus {
+  outline: 0;
+}
+.signup-row:focus-within {
+  border-color: var(--bright);
+  box-shadow: 0 0 0 3px #ffae7226;
+}
+.signup-row button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  padding: 0 clamp(21px, 2.2vw, 36px);
+  min-height: 48px;
+  border-radius: 50px;
+  line-height: 1.25;
+  font-size: 1rem;
+  font-weight: 620;
+  color: #fff;
+  background: var(--accent);
+}
+.signup-row button:hover {
+  background: #ba310a;
+}
+.updates small {
+  display: block;
+  margin: 10px 0 0 18px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: #c4c3ba;
+}
+.footer-columns {
+  padding-block: 48px;
+  display: grid;
+  grid-template-columns: 1fr 0.72fr 2.15fr;
+  gap: 6%;
+}
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+.footer-home {
+  display: block;
+  width: min(100%, 182px);
+}
+.foot-logo {
+  width: 100%;
+  filter: brightness(0) invert(1);
+}
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.socials a {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid #ffffff38;
+  width: 38px;
+  height: 38px;
+}
+.socials a:hover {
+  background: #ffffff14;
+  border-color: var(--bright);
+}
+.footer-brand .btn {
+  background: transparent;
+  border-color: #ffffff69;
+  padding: 12px 17px;
+  white-space: normal;
+}
+.site-end h3 {
+  font-size: 1.125rem;
+  color: white;
+  margin-bottom: 18px;
+  font-weight: 630;
+}
+.footer-list {
+  display: grid;
+  row-gap: 11px;
+  column-gap: clamp(22px, 3vw, 45px);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #d2d2c9;
+}
+.footer-list a {
+  width: fit-content;
+}
+.equipment-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.site-end a:hover {
+  color: var(--bright);
+}
+.footer-legal {
+  border-top: var(--rule);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  font-size: 0.86rem;
+  color: #c8c8be;
+  padding: 25px 65px 36px 0;
+}
+.footer-legal > span {
+  margin-right: auto;
+}
+.footer-legal > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+@media (max-width: 1050px) {
+  .office-layout {
+    grid-template-columns: 40% minmax(0, 1fr);
+    gap: 4%;
+  }
+  .footer-columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+  }
+  .footer-columns nav:last-child {
+    grid-column: 1/-1;
+  }
+  .footer-columns nav:nth-child(2) .footer-list {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer-legal {
+    gap: 15px 24px;
+  }
+  .footer-legal > span {
+    width: 100%;
+  }
+}
+@media (max-width: 850px) {
+  .updates {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .updates small {
+    margin-left: 0;
+  }
+  .office-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .office-copy {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 0 28px;
+  }
+  .office-copy .eyebrow,
+  .office-copy h2 {
+    grid-column: 1/-1;
+  }
+  .office address {
+    margin-bottom: 0;
+  }
+  .office-map {
+    height: 315px;
+  }
+}
+@media (max-width: 640px) {
+  .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-block: 34px;
+  }
+  .footer-brand {
+    gap: 20px;
+  }
+  .footer-home {
+    width: 155px;
+  }
+  .footer-list {
+    font-size: 0.9rem;
+    gap: 13px 17px;
+  }
+  .footer-legal {
+    padding-bottom: 76px;
+    padding-right: 0;
+    gap: 14px 20px;
+    font-size: 0.82rem;
+  }
+  .office-copy {
+    display: block;
+  }
+  .office address {
+    margin-block: 20px 24px;
+    gap: 12px;
+  }
+  .office-layout {
+    padding-block: 40px;
+  }
+  .office-map {
+    height: 300px;
+    border-radius: 18px;
+  }
+  .footer-brand .btn {
+    padding-inline: 18px;
+  }
+}
+@media (max-width: 455px) {
+  .signup-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+  }
+  .signup-row:focus-within {
+    box-shadow: none;
+  }
+  .signup-row label {
+    border: 1px solid #ffffff55;
+    border-radius: 38px;
+    padding: 2px 18px;
+    background: #ffffff0d;
+  }
+  .signup-row label:focus-within {
+    border-color: var(--bright);
+    box-shadow: 0 0 0 3px #ffae7226;
+  }
+  .signup-row button {
+    min-height: 50px;
+    width: 100%;
+  }
+}
+
+/* Keep chat, comparison and back-to-top accessible without covering the map. */
+.footer-tools {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.footer-legal {
+  padding-right: 0;
+  min-height: 102px;
+}
+.footer-tools .chat {
+  color: var(--ink);
+  font-size: 1rem;
+}
+.footer-tools .chat-head {
+  color: #fff;
+}
+.footer-tools .chat a:hover {
+  color: var(--orange);
+}
+.footer-tools .chat-log > div a:hover {
+  color: var(--bright);
+}
+.footer-tools .compare-bar {
+  font-size: 0.93rem;
+}
+footer[data-docked='true'] .footer-tools :is(.bubble, .backtop, .compare-bar) {
+  position: static;
+  translate: none;
+  box-shadow: none;
+}
+footer[data-docked='true'] .footer-tools .compare-bar {
+  border: 1px solid #ffffff42;
+  border-radius: 99px;
+}
+footer[data-docked='true'] .footer-tools :is(.bubble, .backtop) {
+  width: 42px;
+  height: 42px;
+}
+footer[data-docked='true'] .footer-tools .bubble svg {
+  width: 22px;
+  height: 22px;
+}
+footer[data-docked='true'] .footer-tools .backtop {
+  color: white;
+  background: transparent;
+  border: 1px solid #ffffff54;
+}
+footer[data-docked='true'] .footer-tools .backtop:hover {
+  background: #ffffff14;
+}
+@media (max-width: 1050px) {
+  .footer-tools {
+    margin-left: auto;
+  }
+  .footer-legal {
+    position: relative;
+  }
+}
+@media (max-width: 640px) {
+  .footer-legal {
+    padding-bottom: 28px;
+  }
+  .footer-tools {
+    flex: 1 0 100%;
+    justify-content: flex-start;
+    margin-top: 4px;
+  }
+}
+@media (max-width: 355px) {
+  .equipment-list {
+    grid-template-columns: 1fr;
+  }
+  .office address > * {
+    gap: 9px;
+  }
+  .office address {
+    font-size: 0.94rem;
+  }
+  .office-map {
+    border-radius: 12px;
+  }
+  .signup-row input {
+    font-size: 1rem;
+  }
+}
